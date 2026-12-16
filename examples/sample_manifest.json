@@ -1,0 +1,36 @@
+{
+  "voice_id": "S_nVwirYoi2",
+  "voice_name": "向阳_松弛闲聊",
+  "settings": {
+    "model_id": "doubao-seed-tts-3.0",
+    "language_code": "zh",
+    "output_format": {
+      "format": "mp3",
+      "sample_rate": 24000,
+      "bit_rate": 64000
+    },
+    "voice_settings": {
+      "speed": 0.97,
+      "volume": 1,
+      "pitch": 0
+    },
+    "enable_subtitle": true
+  },
+  "items": [
+    {
+      "id": "demo_01_polyphone_and_term",
+      "output": "demo_01_polyphone_and_term.mp3",
+      "text": "其实在 PyTorch 2.x 里跑通梯度下降，核心就这五行代码，只要漏掉这一行，误差曲线就会飞上天！"
+    },
+    {
+      "id": "demo_02_three_gear_emotion_arc",
+      "output": "demo_02_three_gear_emotion_arc.mp3",
+      "text": "[curious] 用 AI 配音做课件最怕像机器人念稿！[surprised] 拿真稿一跑居然连抓出三个大坑！[happy] 好在一套读音词典就能彻底救回来！"
+    },
+    {
+      "id": "demo_03_risky_tag_audit",
+      "output": "demo_03_risky_tag_audit.mp3",
+      "text": "[chuckles] 就这几行基础配置，不会还有人搞不明白吧？只要漏掉这一行，结果直接全错。"
+    }
+  ]
+}
