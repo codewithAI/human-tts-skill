@@ -1,0 +1,46 @@
+{
+  "description": "AI 口播/课件/办公提效防社死读音校准词典（画面字幕保持原文不变，仅在发送给语音合成 API 前自动注入发音映射与 SSML 拼音标签）",
+  "english_phonetics": {
+    "PyTorch": "PieTorch",
+    "pytorch": "PieTorch",
+    "Seed TTS": "Seed，T-T-S",
+    "NumPy": "NumPie",
+    "CUDA": "库达",
+    "SQL": "S-Q-L",
+    "JSON": "Jay-son"
+  },
+  "chinese_polyphones_ssml": {
+    "十二行代码": "十二<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>代码",
+    "五行代码": "五<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>代码",
+    "几行基础": "几<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>基础",
+    "几行代码": "几<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>代码",
+    "五行": "五<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "这一行": "这一<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "十二行": "十二<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "这行": "这<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "一行": "一<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "两行": "两<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "三行": "三<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "十行": "十<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "几行": "几<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "每行": "每<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "命令行": "命令<phoneme alphabet=\"py\" ph=\"hang2\">行</phoneme>",
+    "调参": "<phoneme alphabet=\"py\" ph=\"tiao2\">调</phoneme>参",
+    "重载": "<phoneme alphabet=\"py\" ph=\"chong2\">重</phoneme>载",
+    "长短": "<phoneme alphabet=\"py\" ph=\"chang2\">长</phoneme>短"
+  },
+  "risky_tags_warning": [
+    {
+      "tag": "[chuckles]",
+      "reason": "在偏低沉的男声/科技博主音色上极易产生居高临下的鼻音“哼哼”冷笑感，强烈建议移除并改用自然口语短句"
+    },
+    {
+      "tag": "[轻笑]",
+      "reason": "部分音色同样会触发偏冷的鼻音轻哼，正式出片前务必先做 5 秒单句试听"
+    },
+    {
+      "tag": "[laughs]",
+      "reason": "在严肃干货或排雷转折句前容易显得突兀或不友好，建议仅在明确娱乐语境试听后使用"
+    }
+  ]
+}
