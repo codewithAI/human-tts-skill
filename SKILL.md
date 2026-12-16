@@ -2,12 +2,9 @@
 name: human-tts-skill
 description: >-
   Synthesize natural, human-feel ("活人感") Chinese & bilingual voiceovers without robotic cadence,
-  embarrassing polyphone/acronym mispronunciations (e.g. reading 五行代码 as wǔ xíng or PyTorch as P-Torch),
-  or accidentally sarcastic emotion tags (e.g. [chuckles] sounding like a cold scoff).
-  Includes zero-dependency dry-run linting, SSML polyphone dictionary injection, Doubao Seed TTS 3.0
-  streaming synthesis with millisecond word-level alignment JSON, and automated BGM + SFX + -17 LUFS mixing.
-  Use whenever the user asks to generate AI voiceovers, narrate slides/courses/videos, audit TTS scripts
-  for polyphones, or mix dry TTS audio into broadcast-ready narration.
+  polyphone/acronym bloopers (e.g. 五行代码 read as wǔ xíng, PyTorch as P-Torch), or sarcastic [chuckles] scoffs.
+  Provides zero-dependency --check-only linting, SSML polyphone injection, 3-gear emotional prosody tags,
+  Doubao Seed TTS 3.0 word timestamps, and -17 LUFS BGM mixing. Use for AI voiceovers, slide/video narration, or TTS script audits.
 ---
 
 # Human-Feel TTS Director (`human-tts-skill`)
@@ -21,8 +18,8 @@ Turn raw Chinese or bilingual scripts into natural, conversational, broadcast-re
    - **Fast short-video tech/product sharing**: Close-mic creator voice (e.g. `熬夜极客君` `S_7JwjrYoi2`, `speed=1.02~1.04`).
    - **Long-form slide lectures & corporate training**: Crisp articulate tutor voice (e.g. `摸鱼羊学长` `S_n3FkrYoi2`, `speed=1.02~1.04`).
 2. **Run Free Pre-Flight Linter (`--check-only`)**:
-   - Always run `scripts/tts_director.py --manifest <manifest.json> --check-only` first (`0` API cost).
-   - Automatically rewrites English terms (`PyTorch -> PieTorch`, `Seed TTS -> Seed，T-T-S`) and wraps Chinese polyphones (`五行代码`, `这一行`, `调参`, `重载`) in native SSML `<phoneme alphabet="py" ph="...">` tags while keeping on-screen display captions untouched.
+   - Always run [scripts/tts_director.py](scripts/tts_director.py) with `--manifest <manifest.json> --check-only` first (`0` API cost; see template [examples/sample_manifest.json](examples/sample_manifest.json)).
+   - Automatically rewrites English terms (`PyTorch -> PieTorch`, `Seed TTS -> Seed，T-T-S`) and wraps Chinese polyphones (`五行代码`, `这一行`, `调参`, `重载`) via [references/pronunciation_dict.json](references/pronunciation_dict.json) in native SSML `<phoneme alphabet="py" ph="...">` tags while keeping on-screen display captions untouched.
    - Flags risky emotion tags (`[chuckles]`, `[轻笑]`, `[laughs]`) that produce smug nasal scoffs ("哼哼") on deeper male voices.
 3. **Stream Synthesis + Export Word-Level Millisecond Timestamps**:
    - Run `scripts/tts_director.py --manifest <manifest.json> --env-file <.env>`.
