@@ -5,7 +5,7 @@
 </p>
 
 > **开源作者**：B 站 UP 主 **`nn思嗒嘀`**（GitHub: `codewithAI`）  
-> **兼容智能体**：Claude Code · OpenAI Codex CLI · OpenCode · Google Antigravity · Cursor  
+> **兼容智能体**：**DeepSeek Harness** · Claude Code · OpenAI Codex CLI · OpenCode · Cursor · Google Antigravity  
 > **核心定位**：零第三方 Python 依赖的**中文/双语“活人感”配音导演 Skill**——不改画面字幕原文，在调用 TTS 接口前自动拦截英文术语乱读、中文多音字社死（如把 `五行(háng)代码` 读成风水 `五行(xíng)`）与“阴阳怪气”的嘲讽情绪标签（如 `[chuckles]` 冷笑），并导出毫秒级词时间戳与 `-17 LUFS` 成片混音。
 
 如果这个 Skill 帮你避开了配音翻车坑，欢迎右上角点个 **Star ⭐** 支持持续迭代！
@@ -28,10 +28,12 @@
 ## 二、一键安装与使用方式
 
 ### 方式 A：作为 Agent Skill 安装（推荐，零代码门槛）
-将本仓库放入你的智能体 Skills 目录即可自动激活：
+将本仓库放入对应智能体框架的 Skills 发现目录即可自动激活：
+- **DeepSeek Harness (`dsh`)**：`~/.dsh/skills/human-tts-skill`（全局）或 `<project>/.dsh/skills/human-tts-skill`（项目级；亦兼容通用 `.agents/skills/human-tts-skill`，支持 `skill({ name: "human-tts-skill" })` 按需解析 `resourceBase`）
 - **Claude Code**：`~/.claude/skills/human-tts-skill`
 - **Codex CLI**：`~/.codex/skills/human-tts-skill`
 - **OpenCode**：`~/.config/opencode/skills/human-tts-skill`
+- **Cursor / 通用 `.agents` 规范**：`<project>/.cursor/skills/human-tts-skill` 或 `~/.agents/skills/human-tts-skill`
 
 装好后直接对 Agent 说自然语言即可：
 > *“用 human-tts-skill 帮我把这篇培训讲稿做一次多音字和嘲讽标签排雷预检，然后生成松弛活人感口播并混上轻底噪 BGM，响度统一到 -17 LUFS。”*
